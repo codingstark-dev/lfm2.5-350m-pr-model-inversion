@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# The canonical model weights are published on Hugging Face. Keep generated
+# archives and tokenizer/adapter binaries out of the GitHub source repository.
+model-release/*.zip
+model-release/*/adapter_model.safetensors
+model-release/*/tokenizer.json
+model-release/*/tokenizer_config.json
+model-release/*/chat_template.jinja

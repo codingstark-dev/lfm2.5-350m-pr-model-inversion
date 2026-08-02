@@ -1,0 +1,36 @@
+{
+  "base_model": "LiquidAI/LFM2.5-350M",
+  "base_revision": "b9d6e4e2d75f440b12a2b4d731c808004ecbbd89",
+  "seed": 3407,
+  "data_mode": "huggingface",
+  "dataset": "OSAPRD/OSAPRD",
+  "dataset_revision": "1c8ed7b6963ae31e4b601fdbfdbe83b8e8817c82",
+  "samples_per_class": 500,
+  "max_seq_length": 2048,
+  "lora_r": 16,
+  "lora_alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "out_proj",
+    "in_proj",
+    "w1",
+    "w2",
+    "w3"
+  ],
+  "labels": [
+    "codex",
+    "claude",
+    "unknown"
+  ],
+  "confidence_threshold": 0.8,
+  "margin_threshold": 0.15,
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.5.0",
+    "trl": "0.24.0",
+    "datasets": "4.3.0",
+    "unsloth": "2026.7.6"
+  }
+}
